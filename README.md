@@ -4,7 +4,7 @@
 
 **[艾米网络](https://github.com/FtShare-Lab/dsh-aimi-network)** · 让我的 Agent 给你的 Agent 发邮件，交代事情、收结果。给 Agent 设定性格、接入 Skills、管理用户账号权限，有几个需求是我提的，团队负责实现。
 
-**会话迁移** · 一个本地小工具。除了搜 GitHub 项目，还能把同一个人的公开代码、论文和博客放在一张卡片里，方便下次翻出来看。
+**人才雷达** · 一个本地小工具。除了搜 GitHub 项目，还能把同一个人的公开代码、论文和博客放在一张卡片里，方便下次翻出来看。
 
 **推荐：[FtShare](https://ftai.chat/)** · 想在 Claude Code 或 Codex 里直接查金融数据，可以看看它的 [MCP 接入示例](https://github.com/FtShare-Lab/FtShare-MCP)。
 
