@@ -2,9 +2,9 @@
 
 ## 非凸科技招聘
 
-我正在帮助非凸科技寻找优秀的 AI、算法、工程和产品人才。
+我正在帮助非凸科技寻找优秀的 AI、算法、工程和产品人才。尤其想认识做 **AIGC 和 LLM 应用** 的朋友。
 
-如果你希望参与有技术挑战、能够产生实际影响的项目，欢迎了解我们的机会。
+如果你做过什么有意思的小工具，哪怕目前只有你和几个朋友在用，也欢迎直接发我个链接，我随时试试。
 
 [查看招聘职位](https://app.mokahr.com/social-recruitment/ftkj/146869#/) ·
 [直接发送 CV](mailto:fengxuetao@ft.tech?subject=非凸科技应聘)
@@ -27,7 +27,7 @@
 |---|---|---|---|
 | LMM工程师 | LLM / Agent / Trading | 北京 / 上海 | [查看职位](https://app.mokahr.com/social-recruitment/ftkj/146869#/job/a94cf835-ffd7-442b-ba00-3f1aad9fcaf0) |
 | Researcher | DL / RL / DS | 上海 / 北京 / 深圳 / 成都 | [查看职位](https://app.mokahr.com/social-recruitment/ftkj/146869#/job/d819f99e-3fa6-4266-9781-f69d38bb689a) |
-| 后端工程师 | Rsut / Infra / HPC | 上海 / 北京 / 深圳 / 成都 | [查看职位](https://app.mokahr.com/social-recruitment/ftkj/146869#/job/d819f99e-3fa6-4266-9781-f69d38bb689a) |
+| 后端工程师 | Rust / Infra / HPC | 上海 / 北京 / 深圳 / 成都 | [查看职位](https://app.mokahr.com/social-recruitment/ftkj/146869#/job/d819f99e-3fa6-4266-9781-f69d38bb689a) |
 | 产品经理 | AI 产品 | 北京 / 上海 | [查看职位](https://app.mokahr.com/social-recruitment/ftkj/146869#/job/b302a1fd-13c7-4f88-9e69-30934b91613e) |
 
 ---
@@ -35,13 +35,13 @@
 ## We’d Love to Meet You If You
 
 - 对 AI 和前沿技术有持续兴趣
-- 喜欢解决复杂问题
+- 喜欢解决复杂问题，能独立钻研，也欢迎擅长带队攻坚的朋友
 - 能将想法转化为可靠的产品或系统
 - 重视学习、协作和实际影响
 
 不一定需要大厂背景，我们更看重能力、学习速度和解决问题的方式。
 
-`如果你是重度的AI使用者，可以附上你的消费记录，这是最佳最有利的说明材料！`
+如果你是 AI 重度用户，也可以附上打过码的 AI 消费记录，我觉得这也是很有说服力的材料！
 
 ---
 
