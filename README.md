@@ -25,7 +25,7 @@
 
 | 职位 | 方向 | 工作地点 | 详情 |
 |---|---|---|---|
-| LMM工程师 | LLM / Agent / Trading | 北京 / 上海 | [查看职位](https://app.mokahr.com/social-recruitment/ftkj/146869#/job/a94cf835-ffd7-442b-ba00-3f1aad9fcaf0) |
+| LLM工程师 | LLM / Agent / Trading | 北京 / 上海 | [查看职位](https://app.mokahr.com/social-recruitment/ftkj/146869#/job/a94cf835-ffd7-442b-ba00-3f1aad9fcaf0) |
 | Researcher | DL / RL / DS | 上海 / 北京 / 深圳 / 成都 | [查看职位](https://app.mokahr.com/social-recruitment/ftkj/146869#/job/d819f99e-3fa6-4266-9781-f69d38bb689a) |
 | 后端工程师 | Rust / Infra / HPC | 上海 / 北京 / 深圳 / 成都 | [查看职位](https://app.mokahr.com/social-recruitment/ftkj/146869#/job/d819f99e-3fa6-4266-9781-f69d38bb689a) |
 | 产品经理 | AI 产品 | 北京 / 上海 | [查看职位](https://app.mokahr.com/social-recruitment/ftkj/146869#/job/b302a1fd-13c7-4f88-9e69-30934b91613e) |
